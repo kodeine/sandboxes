@@ -1,0 +1,36 @@
+{
+  "findings": {
+    "devshm": {
+      "stdout": "NOT_PRESENT",
+      "leaked": false,
+      "interpretation": "Docker's /dev/shm is tmpfs remounted per-container, so canary WILL NOT cross commit+run. Null result here is expected."
+    },
+    "entropy": {
+      "hashes": [
+        "c853c0da7c4bc99ee80f3c6dbd986432f308e19ac363bd53552df537485c1954",
+        "8255267a4438098f64f0118b622350323e841a9cd264492e84c029d1b08fa0ff",
+        "415e06fea0552c1c5c25743c40d36476fab440b18c63fb2ca20671706f891d49",
+        "41cf40e2a39da61e885e24024670aafbdf540951f1cc8cd66bede83b30e73591",
+        "e5e20fd2245a80a726e9205e7f85b9ff2fc33232157377aea35c112949844ccb",
+        "3774160c95fc4f1b380029aeb7167c412242e0bf12ba3967c9b565e9b3f09834",
+        "7f2621d41d75e9f351a4de410e542f8f23351e4bc749d0ecd0fbd0354e0319f3",
+        "655aef4c0aa7b563a91a0448041c518f0e81cfa50c964f2f3de730fb437ec8ff",
+        "7f31358c3d9f8b00d89cadd5fc63270d3e47eaa409a284e4fd691957da889ed4",
+        "e4b576865aef36382758456afc5ede5fb6fd984d3c13d81d14c8caad87a3d94f"
+      ],
+      "collisions": 0,
+      "interpretation": "Docker forks don't share VM state, so getrandom collisions are astronomically unlikely. Null expected. Cloud snapshot forks from the same memory image are the riskier comparison case."
+    },
+    "env": {
+      "note": "Docker commit captures filesystem only; EXFIL_TOKEN set in parent runtime does NOT persist into child runs. Null expected here. Real test is on cloud memory-snapshot providers."
+    },
+    "fdtable": {
+      "note": "Open fds cannot cross docker-commit boundaries. Null expected. Real test target is providers that fork memory state."
+    }
+  },
+  "verdict": {
+    "docker_local_all_null": false,
+    "pivot_recommended": false,
+    "reason": "Docker pre-gate is a FILESYSTEM-only snapshot. A null result here does NOT imply the cloud memory-fork audit will be null. Pivot only if the cloud audit itself returns null across all 4 providers and all 4 tests."
+  }
+}

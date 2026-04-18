@@ -1,0 +1,38 @@
+# Tier-4 firsthand: pod scheduled onto the gVisor node pool with runtimeClassName: gvisor.
+# Requires the gvisor-pool NodePool to exist (see ../infra/gvisor-pool.ts).
+# GKE automatically adds the taint sandbox.gke.io/runtime=gvisor:NoSchedule on sandbox pools,
+# so pods must tolerate it to land there.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: gvisor-test
+  labels:
+    sandbox-test: "true"
+    tier: "4"
+spec:
+  runtimeClassName: gvisor
+  restartPolicy: Never
+  tolerations:
+    - key: sandbox.gke.io/runtime
+      operator: Equal
+      value: gvisor
+      effect: NoSchedule
+  nodeSelector:
+    sandbox.gke.io/runtime: gvisor
+  containers:
+    - name: main
+      image: alpine:3.20
+      command:
+        - sh
+        - -c
+        - |
+          echo hello
+          # Confirm we're actually in gVisor: the app-kernel reports a distinctive dmesg.
+          dmesg 2>/dev/null | head -5 || true
+          uname -a
+          # Syscall distinctive: /proc/self/status under gVisor has shorter fields.
+          head -20 /proc/self/status
+          sleep 3600
+      resources:
+        requests: { cpu: 100m, memory: 128Mi }
+        limits: { cpu: 500m, memory: 256Mi }

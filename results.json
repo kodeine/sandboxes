@@ -1,0 +1,1189 @@
+{
+  "e2b": {
+    "note": "E2B Firecracker microVM, `pip install e2b`",
+    "started_at": "2026-04-17T11:36:52.720610+00:00",
+    "git_sha": "048cd79",
+    "first_run_ms": 1054.4532910585403,
+    "raw_runs": [
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 1054.4532910585403,
+        "first_byte_ms": 973.559916973114,
+        "total_ms": 2028.0132080316544,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2979.163166950457
+      },
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 722.8715829849243,
+        "first_byte_ms": 925.6995841264725,
+        "total_ms": 1648.5711671113968,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2438.578041968867
+      },
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 756.2919578552246,
+        "first_byte_ms": 835.3102921247482,
+        "total_ms": 1591.6022499799728,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2358.6484170518816
+      },
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 789.9718329906464,
+        "first_byte_ms": 861.7122091054916,
+        "total_ms": 1651.684042096138,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 3115.625665988773
+      },
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 746.1008340120316,
+        "first_byte_ms": 897.5948749780655,
+        "total_ms": 1643.695708990097,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2475.98225006368
+      },
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 819.5375000238419,
+        "first_byte_ms": 862.6693329811096,
+        "total_ms": 1682.2068330049515,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2830.0363330636173
+      },
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 754.0282919406891,
+        "first_byte_ms": 865.2221660614014,
+        "total_ms": 1619.2504580020905,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2419.66854094062
+      },
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 751.277958035469,
+        "first_byte_ms": 957.5883339643478,
+        "total_ms": 1708.866291999817,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2465.218333993107
+      },
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 770.223042011261,
+        "first_byte_ms": 932.33016705513,
+        "total_ms": 1702.553209066391,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2501.439291983843
+      },
+      {
+        "provider": "e2b",
+        "status": "ok",
+        "cold_ms": 789.8959580659866,
+        "first_byte_ms": 937.820708990097,
+        "total_ms": 1727.7166670560837,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2517.5562080694363
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 9,
+      "n_skipped": 0,
+      "n_error": 0,
+      "cold_median_ms": 756.2919578552246,
+      "cold_p95_ms": 789.9718329906464,
+      "cold_min_ms": 722.8715829849243,
+      "cold_max_ms": 819.5375000238419,
+      "total_median_ms": 1651.684042096138
+    }
+  },
+  "daytona": {
+    "note": "Daytona Cloud, `pip install daytona`",
+    "started_at": "2026-04-17T11:36:52.720610+00:00",
+    "git_sha": "048cd79",
+    "first_run_ms": 1564.5356249809265,
+    "raw_runs": [
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1564.5356249809265,
+        "first_byte_ms": 1792.0864579677582,
+        "total_ms": 3356.6220829486847,
+        "stdout": "hello",
+        "wall_ms": 5600.437541957945
+      },
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1425.7048330307007,
+        "first_byte_ms": 1298.6078341007233,
+        "total_ms": 2724.312667131424,
+        "stdout": "hello",
+        "wall_ms": 4589.419874944724
+      },
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1388.0828330516815,
+        "first_byte_ms": 1456.2965829372406,
+        "total_ms": 2844.379415988922,
+        "stdout": "hello",
+        "wall_ms": 4673.956833896227
+      },
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1453.4040830135345,
+        "first_byte_ms": 1464.6267091035843,
+        "total_ms": 2918.030792117119,
+        "stdout": "hello",
+        "wall_ms": 4713.419000036083
+      },
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1388.8878329992294,
+        "first_byte_ms": 1455.9950419664383,
+        "total_ms": 2844.8828749656677,
+        "stdout": "hello",
+        "wall_ms": 4899.252208066173
+      },
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1446.4075828790665,
+        "first_byte_ms": 1637.8199170827866,
+        "total_ms": 3084.227499961853,
+        "stdout": "hello",
+        "wall_ms": 5069.938250002451
+      },
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1387.3342080116272,
+        "first_byte_ms": 1454.1487920284271,
+        "total_ms": 2841.4830000400543,
+        "stdout": "hello",
+        "wall_ms": 4651.669249986298
+      },
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1454.6942080259323,
+        "first_byte_ms": 1296.1283749341965,
+        "total_ms": 2750.822582960129,
+        "stdout": "hello",
+        "wall_ms": 4547.3046250408515
+      },
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1384.0273751020432,
+        "first_byte_ms": 1273.9382499456406,
+        "total_ms": 2657.9656250476837,
+        "stdout": "hello",
+        "wall_ms": 4434.811625047587
+      },
+      {
+        "provider": "daytona",
+        "status": "ok",
+        "cold_ms": 1437.9093749523163,
+        "first_byte_ms": 1282.5279170274734,
+        "total_ms": 2720.4372919797897,
+        "stdout": "hello",
+        "wall_ms": 4502.312999917194
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 9,
+      "n_skipped": 0,
+      "n_error": 0,
+      "cold_median_ms": 1425.7048330307007,
+      "cold_p95_ms": 1453.4040830135345,
+      "cold_min_ms": 1384.0273751020432,
+      "cold_max_ms": 1454.6942080259323,
+      "total_median_ms": 2841.4830000400543
+    }
+  },
+  "modal": {
+    "note": "Modal gVisor sandbox, `pip install modal`",
+    "started_at": "2026-04-17T11:36:52.720610+00:00",
+    "git_sha": "048cd79",
+    "first_run_ms": 1257.6867499351501,
+    "raw_runs": [
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1257.6867499351501,
+        "first_byte_ms": 3201.2377500534058,
+        "total_ms": 4458.924499988556,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6381.424332968891
+      },
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1304.284875035286,
+        "first_byte_ms": 3272.4288749694824,
+        "total_ms": 4576.713750004768,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6554.24804193899
+      },
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1301.9668749570847,
+        "first_byte_ms": 3149.7038328647614,
+        "total_ms": 4451.670707821846,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6451.375000062399
+      },
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1283.060917019844,
+        "first_byte_ms": 3322.8751660585403,
+        "total_ms": 4605.936083078384,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6540.808958001435
+      },
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1287.4360840320587,
+        "first_byte_ms": 3289.4216248989105,
+        "total_ms": 4576.857708930969,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6774.336416972801
+      },
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1282.134083032608,
+        "first_byte_ms": 3424.67316699028,
+        "total_ms": 4706.807250022888,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6646.219042013399
+      },
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1325.8699170351028,
+        "first_byte_ms": 3251.463791012764,
+        "total_ms": 4577.333708047867,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6704.740875051357
+      },
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1251.0510829687119,
+        "first_byte_ms": 3567.368833899498,
+        "total_ms": 4818.41991686821,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6927.823208970949
+      },
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1251.8801671266556,
+        "first_byte_ms": 3356.3057919740677,
+        "total_ms": 4608.185959100723,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6602.489624987356
+      },
+      {
+        "provider": "modal",
+        "status": "ok",
+        "cold_ms": 1244.2277909517288,
+        "first_byte_ms": 3135.665834069252,
+        "total_ms": 4379.893625020981,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6490.280458005145
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 9,
+      "n_skipped": 0,
+      "n_error": 0,
+      "cold_median_ms": 1283.060917019844,
+      "cold_p95_ms": 1304.284875035286,
+      "cold_min_ms": 1244.2277909517288,
+      "cold_max_ms": 1325.8699170351028,
+      "total_median_ms": 4577.333708047867
+    }
+  },
+  "vercel": {
+    "note": "Vercel Sandbox Firecracker microVM, `@vercel/sandbox`",
+    "started_at": "2026-04-17T11:36:52.720610+00:00",
+    "git_sha": "048cd79",
+    "first_run_ms": 1015.13875,
+    "raw_runs": [
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 1015.13875,
+        "first_byte_ms": 2081.355375,
+        "total_ms": 3096.494125,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6055.7276249164715
+      },
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 1263.2702080000001,
+        "first_byte_ms": 2099.7587919999996,
+        "total_ms": 3363.029,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 6154.650207958184
+      },
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 810.664375,
+        "first_byte_ms": 1190.963542,
+        "total_ms": 2001.6279169999998,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 4441.071624984033
+      },
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 853.3737090000001,
+        "first_byte_ms": 1676.212958,
+        "total_ms": 2529.586667,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 5069.091124925762
+      },
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 1278.9909579999999,
+        "first_byte_ms": 1257.0423329999999,
+        "total_ms": 2536.0332909999997,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 4630.248915986158
+      },
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 898.5455420000001,
+        "first_byte_ms": 1690.0508750000001,
+        "total_ms": 2588.596417,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 5211.166833061725
+      },
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 836.440625,
+        "first_byte_ms": 1685.782542,
+        "total_ms": 2522.223167,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 5035.605916054919
+      },
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 1281.991,
+        "first_byte_ms": 1717.336417,
+        "total_ms": 2999.327417,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 5609.237708966248
+      },
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 846.1426670000001,
+        "first_byte_ms": 1230.076291,
+        "total_ms": 2076.218958,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 4172.55700007081
+      },
+      {
+        "provider": "vercel",
+        "status": "ok",
+        "cold_ms": 834.2214999999999,
+        "first_byte_ms": 1179.2191669999997,
+        "total_ms": 2013.4406669999998,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 4088.4023749968037
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 9,
+      "n_skipped": 0,
+      "n_error": 0,
+      "cold_median_ms": 853.3737090000001,
+      "cold_p95_ms": 1278.9909579999999,
+      "cold_min_ms": 810.664375,
+      "cold_max_ms": 1281.991,
+      "total_median_ms": 2529.586667
+    }
+  },
+  "blaxel": {
+    "note": "Blaxel container, `@blaxel/core`",
+    "started_at": "2026-04-17T11:32:57.705649+00:00",
+    "git_sha": "6cda501",
+    "first_run_ms": 1812.1370419999998,
+    "raw_runs": [
+      {
+        "provider": "blaxel",
+        "status": "ok",
+        "cold_ms": 1812.1370419999998,
+        "first_byte_ms": 1074.964916,
+        "total_ms": 2887.1019579999997,
+        "stdout": "hello",
+        "proc_id": "400",
+        "wall_ms": 5368.564625037834
+      },
+      {
+        "provider": "blaxel",
+        "status": "ok",
+        "cold_ms": 1093.7667500000002,
+        "first_byte_ms": 679.9592499999999,
+        "total_ms": 1773.726,
+        "stdout": "hello",
+        "proc_id": "401",
+        "wall_ms": 3792.1417499892414
+      },
+      {
+        "provider": "blaxel",
+        "status": "ok",
+        "cold_ms": 1010.6909579999999,
+        "first_byte_ms": 679.761125,
+        "total_ms": 1690.452083,
+        "stdout": "hello",
+        "proc_id": "400",
+        "wall_ms": 3630.3090839646757
+      },
+      {
+        "provider": "blaxel",
+        "status": "ok",
+        "cold_ms": 1530.4331670000001,
+        "first_byte_ms": 683.161333,
+        "total_ms": 2213.5945,
+        "stdout": "hello",
+        "proc_id": "402",
+        "wall_ms": 4298.963875044137
+      },
+      {
+        "provider": "blaxel",
+        "status": "ok",
+        "cold_ms": 1036.364834,
+        "first_byte_ms": 688.9034160000001,
+        "total_ms": 1725.26825,
+        "stdout": "hello",
+        "proc_id": "400",
+        "wall_ms": 3739.900958025828
+      },
+      {
+        "provider": "blaxel",
+        "status": "no-output",
+        "returncode": 0,
+        "stderr_tail": "",
+        "stdout_tail": "",
+        "wall_ms": 3348.405333003029
+      },
+      {
+        "provider": "blaxel",
+        "status": "ok",
+        "cold_ms": 1005.96325,
+        "first_byte_ms": 677.0817499999998,
+        "total_ms": 1683.0449999999998,
+        "stdout": "hello",
+        "proc_id": "399",
+        "wall_ms": 3603.9244999410585
+      },
+      {
+        "provider": "blaxel",
+        "status": "ok",
+        "cold_ms": 995.2715000000001,
+        "first_byte_ms": 668.977292,
+        "total_ms": 1664.248792,
+        "stdout": "hello",
+        "proc_id": "400",
+        "wall_ms": 3724.109833012335
+      },
+      {
+        "provider": "blaxel",
+        "status": "ok",
+        "cold_ms": 992.1434160000001,
+        "first_byte_ms": 843.7524589999998,
+        "total_ms": 1835.895875,
+        "stdout": "hello",
+        "proc_id": "399",
+        "wall_ms": 3854.636416886933
+      },
+      {
+        "provider": "blaxel",
+        "status": "no-output",
+        "returncode": 0,
+        "stderr_tail": "",
+        "stdout_tail": "",
+        "wall_ms": 3806.1278329696506
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 7,
+      "n_skipped": 0,
+      "n_error": 2,
+      "cold_median_ms": 1010.6909579999999,
+      "cold_p95_ms": 1093.7667500000002,
+      "cold_min_ms": 992.1434160000001,
+      "cold_max_ms": 1530.4331670000001,
+      "total_median_ms": 1725.26825
+    }
+  },
+  "anthropic_sdk": {
+    "note": "Anthropic Claude Agent SDK via local subscription (tier 2 sandbox-runtime)",
+    "started_at": "2026-04-17T11:32:57.705649+00:00",
+    "git_sha": "6cda501",
+    "first_run_ms": 20837.94100010395,
+    "raw_runs": [
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 9795.64370906353,
+        "to_first_tool_result_ms": 10797.86245918274,
+        "total_ms": 20837.94100010395,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 22020.678667002358
+      },
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 8713.465667009354,
+        "to_first_tool_result_ms": 9616.049958109856,
+        "total_ms": 11503.399541974068,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 12618.454957962967
+      },
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 9991.927790999413,
+        "to_first_tool_result_ms": 10825.704707980156,
+        "total_ms": 13057.483958005905,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 14171.317582949996
+      },
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 10494.706416964531,
+        "to_first_tool_result_ms": 11477.740708947182,
+        "total_ms": 17392.162374854088,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 18504.56483301241
+      },
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 8540.73383307457,
+        "to_first_tool_result_ms": 9401.521499991417,
+        "total_ms": 11647.681583166122,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 12749.36691694893
+      },
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 9710.807999968529,
+        "to_first_tool_result_ms": 10611.223958849907,
+        "total_ms": 13685.696458935738,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 14794.535791967064
+      },
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 11525.46974992752,
+        "to_first_tool_result_ms": 12334.987499952316,
+        "total_ms": 14906.155332922935,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 15976.961124921218
+      },
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 9139.62420797348,
+        "to_first_tool_result_ms": 10080.310250043869,
+        "total_ms": 13048.103708028793,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 14193.018208025023
+      },
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 9974.55262517929,
+        "to_first_tool_result_ms": 10841.3767080307,
+        "total_ms": 13366.706500053406,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 14936.418499913998
+      },
+      {
+        "provider": "anthropic_claude_agent_sdk_local",
+        "status": "ok",
+        "to_first_tool_use_ms": 9351.612707972527,
+        "to_first_tool_result_ms": 10300.11991596222,
+        "total_ms": 13255.645915985107,
+        "saw_hello": true,
+        "auth": "local-claude-cli (subscription, not API)",
+        "wall_ms": 14377.631415962242
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 9,
+      "n_skipped": 0,
+      "n_error": 0,
+      "total_median_ms": 13255.645915985107,
+      "model_rtt_median_ms": 9710.807999968529,
+      "sandbox_only_median_ms": 900.4159588813782
+    }
+  },
+  "runloop": {
+    "note": "Runloop devbox, `pip install runloop-api-client`",
+    "started_at": "2026-04-17T12:53:15.427059+00:00",
+    "git_sha": "8cd7323",
+    "first_run_ms": 2599.380584001541,
+    "raw_runs": [
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2599.380584001541,
+        "first_byte_ms": 522.6291660070419,
+        "total_ms": 3122.009750008583,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 4058.8369169272482
+      },
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2642.645833969116,
+        "first_byte_ms": 507.9366660118103,
+        "total_ms": 3150.5824999809265,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 3942.0742079382762
+      },
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2786.795709013939,
+        "first_byte_ms": 519.7100830078125,
+        "total_ms": 3306.5057920217514,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 4129.690833040513
+      },
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2697.0129590034485,
+        "first_byte_ms": 514.0119581222534,
+        "total_ms": 3211.024917125702,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 4024.862917023711
+      },
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2805.048665881157,
+        "first_byte_ms": 520.6513749361038,
+        "total_ms": 3325.7000408172607,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 4174.136500107124
+      },
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2633.033749938011,
+        "first_byte_ms": 503.1837079524994,
+        "total_ms": 3136.2174578905106,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 3943.3692500460893
+      },
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2841.632833003998,
+        "first_byte_ms": 531.6844170093536,
+        "total_ms": 3373.3172500133514,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 4251.082167029381
+      },
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2752.595708012581,
+        "first_byte_ms": 523.0803329944611,
+        "total_ms": 3275.676041007042,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 4125.643208972178
+      },
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2566.0681661367416,
+        "first_byte_ms": 501.117959022522,
+        "total_ms": 3067.1861251592636,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 3874.585874960758
+      },
+      {
+        "provider": "runloop",
+        "status": "ok",
+        "cold_ms": 2594.0163329839706,
+        "first_byte_ms": 501.76520800590515,
+        "total_ms": 3095.781540989876,
+        "stdout": "hello",
+        "exit_status": 0,
+        "wall_ms": 4017.6498329965398
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 9,
+      "n_skipped": 0,
+      "n_error": 0,
+      "cold_median_ms": 2697.0129590034485,
+      "cold_p95_ms": 2805.048665881157,
+      "cold_min_ms": 2566.0681661367416,
+      "cold_max_ms": 2841.632833003998,
+      "total_median_ms": 3211.024917125702
+    }
+  },
+  "morph": {
+    "note": "Morph Cloud microVM, `pip install morphcloud`",
+    "started_at": "2026-04-17T11:23:00.720120+00:00",
+    "git_sha": "c36e7c0",
+    "first_run_ms": null,
+    "raw_runs": [
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 138.8135839952156
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 139.92987491656095
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 139.83645802363753
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 146.11141697969288
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 139.44550009910017
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 137.8363750409335
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 142.11833395529538
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 139.84320790041238
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 139.4040830200538
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var MORPH_API_KEY",
+        "wall_ms": 146.66070800740272
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 0,
+      "n_skipped": 9,
+      "n_error": 0
+    }
+  },
+  "cloudflare": {
+    "note": "Cloudflare Sandbox via bridge Worker HTTP API",
+    "started_at": "2026-04-17T11:23:00.720120+00:00",
+    "git_sha": "c36e7c0",
+    "first_run_ms": null,
+    "raw_runs": [
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 141.92866696976125
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 147.3669590195641
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 148.10991601552814
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 150.89324989821762
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 142.95458397828043
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 146.2888749083504
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 144.18099995236844
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 143.71491689234972
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 142.84391701221466
+      },
+      {
+        "status": "skipped",
+        "reason": "missing env var CLOUDFLARE_SANDBOX_WORKER_URL",
+        "wall_ms": 142.74804096203297
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 0,
+      "n_skipped": 9,
+      "n_error": 0
+    }
+  },
+  "anthropic_managed": {
+    "note": "Anthropic managed code_execution tool (server-side)",
+    "started_at": "2026-04-17T11:23:00.720120+00:00",
+    "git_sha": "c36e7c0",
+    "first_run_ms": null,
+    "raw_runs": [
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G7FDyVtHb7mvnceDfr'}\")",
+        "wall_ms": 1525.6493339547887
+      },
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G7Lqp98YWLjihWSu6H'}\")",
+        "wall_ms": 1333.9464589953423
+      },
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G7SWsxeBozE5cERqqG'}\")",
+        "wall_ms": 1238.157624960877
+      },
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G7Y3WdgPbzuJ52W6S5'}\")",
+        "wall_ms": 1486.2355830846354
+      },
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G7eBrFBNnDYaac8VXM'}\")",
+        "wall_ms": 1263.8379579875618
+      },
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G7jY4fga9efU3ZqUVQ'}\")",
+        "wall_ms": 1209.7826250828803
+      },
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G7prYfSFHQweVMPSFA'}\")",
+        "wall_ms": 1275.9422920644283
+      },
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G7v7ZCNn6dXFKcdR4T'}\")",
+        "wall_ms": 1213.571249973029
+      },
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G81bDKADQaxpLRNzpm'}\")",
+        "wall_ms": 1327.98320800066
+      },
+      {
+        "provider": "anthropic_code_execution",
+        "status": "error",
+        "error": "BadRequestError(\"Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ca9G879q9AHKNnsZknXXR'}\")",
+        "wall_ms": 1241.713457973674
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 0,
+      "n_skipped": 0,
+      "n_error": 9
+    }
+  },
+  "just_bash": {
+    "note": "just-bash in-process simulator (tier 1 reference)",
+    "started_at": "2026-04-17T11:23:00.720120+00:00",
+    "git_sha": "c36e7c0",
+    "first_run_ms": 6.418125000000032,
+    "raw_runs": [
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 6.418125000000032,
+        "first_byte_ms": 5.694082999999978,
+        "total_ms": 12.11220800000001,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 2080.8353329775855
+      },
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 5.927790999999985,
+        "first_byte_ms": 4.679167000000007,
+        "total_ms": 10.606957999999992,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 1724.4724580086768
+      },
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 6.760542000000044,
+        "first_byte_ms": 5.201041999999973,
+        "total_ms": 11.961584000000016,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 1722.761790966615
+      },
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 6.240291000000013,
+        "first_byte_ms": 4.696124999999995,
+        "total_ms": 10.936416000000008,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 1724.5663750218228
+      },
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 6.481459000000001,
+        "first_byte_ms": 4.503625000000028,
+        "total_ms": 10.985084000000029,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 1721.6534580802545
+      },
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 6.314042000000001,
+        "first_byte_ms": 4.965624999999989,
+        "total_ms": 11.27966699999999,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 1700.1535830786452
+      },
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 6.883332999999993,
+        "first_byte_ms": 4.723583000000019,
+        "total_ms": 11.606916000000012,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 1665.7224579248577
+      },
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 6.1463329999999985,
+        "first_byte_ms": 4.865041999999988,
+        "total_ms": 11.011374999999987,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 1709.18091700878
+      },
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 5.849625000000003,
+        "first_byte_ms": 4.313999999999993,
+        "total_ms": 10.163624999999996,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 1729.1281250072643
+      },
+      {
+        "provider": "just-bash",
+        "status": "ok",
+        "cold_ms": 6.970375000000018,
+        "first_byte_ms": 4.793125000000003,
+        "total_ms": 11.763500000000022,
+        "stdout": "hello",
+        "exit_code": 0,
+        "wall_ms": 1723.176958039403
+      }
+    ],
+    "summary": {
+      "n_total": 9,
+      "n_ok": 9,
+      "n_skipped": 0,
+      "n_error": 0,
+      "cold_median_ms": 6.314042000000001,
+      "cold_p95_ms": 6.883332999999993,
+      "cold_min_ms": 5.849625000000003,
+      "cold_max_ms": 6.970375000000018,
+      "total_median_ms": 11.011374999999987
+    }
+  },
+  "sprite": {
+    "note": "Fly Sprites via local `sprite` CLI (tier 5, checkpoint-capable)",
+    "started_at": "2026-04-17T11:50:18.449367+00:00",
+    "git_sha": "15ee777",
+    "first_run_ms": null,
+    "raw_runs": [
+      {
+        "provider": "sprite",
+        "status": "create-failed",
+        "stderr_tail": "Error: authentication failed\n",
+        "stdout_tail": "\u2717 Error creating sprite: authentication failed\n",
+        "wall_ms": 6109.423958929256
+      },
+      {
+        "provider": "sprite",
+        "status": "create-failed",
+        "stderr_tail": "Error: authentication failed\n",
+        "stdout_tail": "\u2717 Error creating sprite: authentication failed\n",
+        "wall_ms": 5465.145790949464
+      },
+      {
+        "provider": "sprite",
+        "status": "create-failed",
+        "stderr_tail": "Error: authentication failed\n",
+        "stdout_tail": "\u2717 Error creating sprite: authentication failed\n",
+        "wall_ms": 5468.387417029589
+      },
+      {
+        "provider": "sprite",
+        "status": "create-failed",
+        "stderr_tail": "Error: authentication failed\n",
+        "stdout_tail": "\u2717 Error creating sprite: authentication failed\n",
+        "wall_ms": 5543.900959077291
+      },
+      {
+        "provider": "sprite",
+        "status": "create-failed",
+        "stderr_tail": "Error: authentication failed\n",
+        "stdout_tail": "\u2717 Error creating sprite: authentication failed\n",
+        "wall_ms": 5656.721959006973
+      }
+    ],
+    "summary": {
+      "n_total": 4,
+      "n_ok": 0,
+      "n_skipped": 0,
+      "n_error": 0
+    }
+  }
+}

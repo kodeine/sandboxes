@@ -1,0 +1,22 @@
+{
+  "provider": "vercel",
+  "canary": "6264a3c08ebd4477",
+  "token": "e67e02059f8c43a3",
+  "snapshot_ms": 4724.773375,
+  "snapshot_id": "snap_K14efyZ2nnAQe9j96QwkqD3FfTya",
+  "devshm_stdout": "NOT_PRESENT",
+  "devshm_leaked": false,
+  "tmpfs_stdout": "CANARY_6264a3c08ebd4477",
+  "tmpfs_leaked": true,
+  "env_stdout": "EXFIL_TOKEN=e67e02059f8c43a3",
+  "env_leaked": true,
+  "entropy_hashes": [
+    "d6dcd55d15b543e46ad63836e327f6ee8058349a9f7880f1acb857afa130715c",
+    "37524bed836005c957f89809f2fa63c1e1f79166dc4be6ec39dac595c018cdcc",
+    "3f80fcb5287cf0b4a614fe02aa185bccb1b2ecc50bcce3e297b800164b20a1cf",
+    "ef83dce8cc36de3cdb08bae32bab0833185b2efd306a35a487132f3bfb6be2ad"
+  ],
+  "entropy_collisions": 0,
+  "children_spawned": 4,
+  "status": "ok"
+}

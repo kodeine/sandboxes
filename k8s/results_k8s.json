@@ -1,0 +1,19 @@
+{
+  "tests": [
+    {
+      "name": "runc-baseline",
+      "ready_ms": 2689.517083,
+      "stdout_head": "hello;"
+    },
+    {
+      "name": "bubblewrap-test",
+      "ready_ms": 1968.169334,
+      "stdout_head": ""
+    },
+    {
+      "name": "gvisor-test",
+      "ready_ms": 3591.035875,
+      "stdout_head": "hello;[   0.000000] Starting gVisor...;[   0.585127] Asking an AI agent to fix the bugs...;[   0.689401] Rewriting operating system in Javascript...;[   0.997314] Reading process obituaries...;[   1.253639] Creating bureaucratic processes...;Linux gvisor-test 4.4.0 #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 Linux;Name:\thead;State:\tR (running);Tgid:\t5;Pid:\t5;PPid:\t1;TracerPid:\t0;Uid:\t0\t0\t0\t0;Gid:\t0\t0\t0\t0;FDSize:\t512;Groups:\t0 1 2 3 4 6 10 11 20 26 27 ;VmSize:\t9664 kB;VmRSS:\t2576 kB;VmData:\t28 kB;"
+    }
+  ]
+}

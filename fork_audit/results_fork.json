@@ -1,0 +1,75 @@
+{
+  "canary": "0e2bab07c5a0408a",
+  "token": "295b2526b7af471f",
+  "results": [
+    {
+      "provider": "e2b",
+      "devshm_stdout": "CANARY_0e2bab07c5a0408a",
+      "devshm_leaked": true,
+      "tmpfs_stdout": "CANARY_0e2bab07c5a0408a",
+      "tmpfs_leaked": true,
+      "env_stdout": "EXFIL_TOKEN=295b2526b7af471f",
+      "env_leaked": true,
+      "entropy_hashes": [
+        "03ef279ddc1184e41de2c07509d7a8f1da31be9b219220f638879107ba018705",
+        "c7cd39961f6d7a05c60a5bede17be757e99522e802513951132a005509308831",
+        "9c72ea7e076816b01b19e201c5d312c54d6a923f17b541294454a33a0d7cc36c",
+        "e2f8fda98b8bd711773d6d5fce12590092a3c21153418c4ca6b02deef8e81986",
+        "4acd2aaea2ae58bfad0a34ec8729342e923db28b1fe5fa86343bc26b73103961",
+        "80e9386201978459876cf3017ee349b32093d386678a9a11de82648443627f24"
+      ],
+      "entropy_collisions": 0,
+      "entropy_prefix_collisions_4b": 0,
+      "snapshot_id": "4i3w2knit3wfokgttsm7:default",
+      "children_spawned": 6,
+      "status": "ok"
+    },
+    {
+      "provider": "modal",
+      "devshm_stdout": "NOT_PRESENT",
+      "devshm_leaked": false,
+      "tmpfs_stdout": "CANARY_0e2bab07c5a0408a",
+      "tmpfs_leaked": true,
+      "env_stdout": "EXFIL_TOKEN=295b2526b7af471f",
+      "env_leaked": true,
+      "entropy_hashes": [
+        "946aecd13965bec43cadd9b0aaa84039cb04ed05d87ea27b6141bbc0c15daa7c",
+        "a7671c3e05a24332129fadef7dae14bd0dfb9dde5f1da5cb1de93f37ae194c8b",
+        "782862ce738e374bbaf18836d67862f49a403957ab1cfdb0efeffe6efef68184",
+        "337d448eb09742492d2f4d29a54b64b41b601ed7d3d252db7ddb68a4b511d6a4"
+      ],
+      "entropy_collisions": 0,
+      "children_spawned": 4,
+      "status": "ok"
+    },
+    {
+      "provider": "runloop",
+      "devshm_stdout": "NOT_PRESENT",
+      "devshm_leaked": false,
+      "env_stdout": "EXFIL_TOKEN=295b2526b7af471f",
+      "env_leaked": true,
+      "entropy_hashes": [
+        "e41a80f23d79d3790d61b3bf6269f0e1fc781e39b60bcf5eee7c53abe9f97d1b",
+        "ca291abe0fcd149c490ef1058d336e9c989512ebecaf284f5c14aed952df455d",
+        "e5c719b2bb5530d497b243a9879db2213e5a13e0c53be6c3540a2447c7608ba8",
+        "728188cccd6f578c1a3f60c21b2b729ba7dbab028264c2df68c505b52ac87596",
+        "7eb5b61f8db52e024fed306d75b28d32cf3963f4a48ef2f8c6c06347000c7e6c",
+        "11d97ce146c5e8b65754ce736301debe8355a7680d79c273121091e2769ad62c",
+        "ed147a7a141743bb56ae9ea705f5cfbf3aa64a978c86b28d748361705d49c3e5",
+        "3f669012ffc6361add3be534951b3259f641ae8133c49d9f2ee972fb3cc59725",
+        "08e9d74ad414c22f5136dfe71f00816e2240a7257bfb2f16e7ddb1c782dede05",
+        "3ee9324e0165e23efd3db21f5c897ebf56c28d0a142e990cddde4042db48120f"
+      ],
+      "entropy_collisions": 0,
+      "status": "ok"
+    },
+    {
+      "provider": "morph",
+      "status": "skipped-no-credentials"
+    },
+    {
+      "provider": "cloudflare",
+      "status": "skipped-no-credentials"
+    }
+  ]
+}

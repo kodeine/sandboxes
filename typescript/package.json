@@ -1,0 +1,18 @@
+{
+  "name": "sandboxes-typescript",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TypeScript provider scripts for the sandboxes benchmark + fork audit.",
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@vercel/sandbox": "^1.10.0",
+    "@blaxel/core": "^0.2.79",
+    "just-bash": "^2.14.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}

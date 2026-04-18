@@ -1,0 +1,18 @@
+# Tier-3 baseline: a standard GKE pod on the default-pool runs as a runc container.
+# Measure wall-clock from `kubectl apply` → pod Ready → first stdout of echo.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: runc-baseline
+  labels:
+    sandbox-test: "true"
+    tier: "3"
+spec:
+  restartPolicy: Never
+  containers:
+    - name: main
+      image: alpine:3.20
+      command: ["sh", "-c", "echo hello && sleep 3600"]
+      resources:
+        requests: { cpu: 100m, memory: 128Mi }
+        limits: { cpu: 500m, memory: 256Mi }

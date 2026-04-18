@@ -1,0 +1,127 @@
+[
+    {
+        "name": "node-baseline",
+        "cmd": [
+            "node",
+            "-e",
+            "console.log(\"hello\")"
+        ],
+        "runs": [
+            {
+                "iter": 0,
+                "ms": 29.25825,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 1,
+                "ms": 21.68175,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 2,
+                "ms": 22.600417,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 3,
+                "ms": 29.669833,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 4,
+                "ms": 25.934584,
+                "exit": 0,
+                "stdout": "hello"
+            }
+        ]
+    },
+    {
+        "name": "sandbox-exec",
+        "cmd": [
+            "sandbox-exec",
+            "-p",
+            "(version 1)(allow default)",
+            "/bin/echo",
+            "hello"
+        ],
+        "runs": [
+            {
+                "iter": 0,
+                "ms": 9.799167,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 1,
+                "ms": 8.443,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 2,
+                "ms": 8.134792,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 3,
+                "ms": 8.046833,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 4,
+                "ms": 7.367459,
+                "exit": 0,
+                "stdout": "hello"
+            }
+        ]
+    },
+    {
+        "name": "docker-runc",
+        "cmd": [
+            "docker",
+            "run",
+            "--rm",
+            "alpine:3.20",
+            "echo",
+            "hello"
+        ],
+        "runs": [
+            {
+                "iter": 0,
+                "ms": 372.326917,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 1,
+                "ms": 232.52275,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 2,
+                "ms": 223.008792,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 3,
+                "ms": 205.965125,
+                "exit": 0,
+                "stdout": "hello"
+            },
+            {
+                "iter": 4,
+                "ms": 216.032542,
+                "exit": 0,
+                "stdout": "hello"
+            }
+        ]
+    }
+]

@@ -1,0 +1,25 @@
+[project]
+name = "sandboxes"
+version = "0.1.0"
+description = "Cold-start benchmarks + snapshot-fork state-leak audit across AI agent sandbox providers."
+requires-python = ">=3.11"
+dependencies = [
+    # Provider SDKs
+    "e2b>=1.0",
+    "daytona>=0.1",
+    "modal>=0.60",
+    "runloop-api-client>=0.1",
+    "morphcloud>=0.1",
+    "anthropic>=0.40",
+    "claude-agent-sdk>=0.1",
+    # HTTP for Cloudflare bridge Worker
+    "httpx>=0.27",
+    # Env loading (the orchestrator parses .env without it, but provider scripts use it)
+    "python-dotenv>=1.0",
+    # Optional: agentic browser signup (Path A) — heavyweight, comment out if unused
+    "browser-use>=0.11.13",
+    "agentmail>=0.4.15",
+]
+
+[tool.uv]
+package = false

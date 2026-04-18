@@ -1,0 +1,46 @@
+# Tier-2 firsthand test: bubblewrap (Linux process isolation) running INSIDE a GKE pod.
+# We test whether bubblewrap correctly restricts its child, regardless of the outer
+# container layer. This is the "sandbox inside a sandbox" experiment — see the post's
+# sidebar explaining why that's a legitimate test, not a stacking fudge.
+#
+# Install bubblewrap via apt, then run the isolation proof:
+#   - Child sees nothing at /opt (read-only bind is not granted)
+#   - Child's network is isolated
+apiVersion: v1
+kind: Pod
+metadata:
+  name: bubblewrap-test
+  labels:
+    sandbox-test: "true"
+    tier: "2"
+spec:
+  restartPolicy: Never
+  containers:
+    - name: main
+      image: ubuntu:24.04
+      command:
+        - bash
+        - -lc
+        - |
+          set -e
+          apt-get update -qq
+          apt-get install -qq -y bubblewrap >/dev/null 2>&1
+
+          mkdir -p /opt/secret
+          echo 'HIDDEN_VALUE' > /opt/secret/canary
+
+          echo '--- unprivileged bwrap, no /opt bind ---'
+          bwrap \
+            --ro-bind /usr /usr \
+            --ro-bind /bin /bin \
+            --ro-bind /lib /lib \
+            --ro-bind /lib64 /lib64 \
+            --proc /proc --dev /dev \
+            --tmpfs /tmp \
+            --unshare-all \
+            /bin/sh -c 'ls /opt 2>&1 || echo "opt-not-visible"; cat /opt/secret/canary 2>&1 || echo "canary-blocked"'
+
+          sleep 3600
+      resources:
+        requests: { cpu: 100m, memory: 128Mi }
+        limits: { cpu: 500m, memory: 512Mi }
