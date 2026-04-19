@@ -8,11 +8,8 @@ Auth: RUNLOOP_API_KEY from dashboard ($50 signup credits).
 from __future__ import annotations
 
 import asyncio
-import sys
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent))
-from common import emit, load_env, now_ms, require_key, run_once_wrapper  # noqa: E402
+from sandboxes.common import emit, load_env, now_ms, require_key, run_once_wrapper
 
 
 async def run_async() -> None:

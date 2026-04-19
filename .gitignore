@@ -10,10 +10,13 @@ __pycache__/
 .venv/
 .uv/
 
-# Node
+# Node — we use pnpm; reject npm/yarn lockfiles (they desync from pnpm-lock.yaml)
 node_modules/
 package-lock.json
+yarn.lock
 *.tsbuildinfo
+# Vendor disclosures (kept locally; published only after the vendor responds)
+*_DISCLOSURE_DRAFT.md
 
 # Editors / OS
 .DS_Store

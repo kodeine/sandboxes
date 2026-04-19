@@ -12,11 +12,8 @@ post cite that alongside "model+container" framing.
 
 from __future__ import annotations
 
-import sys
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent))
-from common import emit, load_env, now_ms, require_key, run_once_wrapper  # noqa: E402
+from sandboxes.common import emit, load_env, now_ms, require_key, run_once_wrapper
 
 
 def main() -> None:

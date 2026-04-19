@@ -35,32 +35,42 @@ Companion to the blog post: [Sandboxes for AI agents: what I measured across sev
 
 ## Quick start
 
+Requirements: [uv](https://docs.astral.sh/uv/) for Python, [pnpm](https://pnpm.io/) for TypeScript.
+
 ```bash
 # 1. Install
-cd python && uv sync && cd ..
-cd typescript && npm install && cd ..
+(cd python && uv sync)
+(cd typescript && pnpm install)
 
 # 2. Add credentials
 cp .env.example .env
 # Edit .env — fill any provider you can access without a credit card.
 # The harness skips providers whose keys are missing.
 
-# 3. Validate keys
-cd python && uv run python -m sandboxes.check_keys
+# 3. Validate keys (optional, but cheap)
+(cd python && uv run python -m sandboxes.check_keys)
 
 # 4. Run everything
-cd ..
 bash run_all.sh
 ```
 
 `run_all.sh` runs (in order):
+
 1. local-tier benchmarks (no cloud needed)
 2. Docker fork-audit pre-gate (validates the probe methodology locally)
 3. cloud cold-start benchmark across every provider with valid credentials (N=10, merged into `results.json`)
 4. snapshot-fork state-leak audit (writes `fork_audit/results_fork.json`)
-5. GKE pod-tier benchmarks if `kubectl` is configured
+5. GKE pod-tier benchmarks if `kubectl` is configured (gate on a specific cluster with `EXPECTED_KUBE_CONTEXT=...`)
 
 Pass `--skip-k8s` or `--skip-fork` to subset.
+
+### Optional extras
+
+```bash
+# Path A — agentic browser signup (Playwright + browser-use)
+(cd python && uv sync --extra signup-agent)
+SIGNUP_GOOGLE_EMAIL=you@example.com uv run python -m sandboxes.signup_agent e2b
+```
 
 ## Adding a provider
 

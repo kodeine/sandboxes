@@ -1,14 +1,14 @@
 /**
- * Pulumi NodePool resource adding GKE Sandbox (gVisor) to the openskillmd cluster.
+ * Pulumi NodePool snippet — adds a GKE Sandbox (gVisor) node pool to an
+ * existing GKE cluster. Drop into your Pulumi TypeScript stack alongside the
+ * cluster definition; the helper takes a cluster handle and returns the
+ * NodePool resource.
  *
  * Validated against @pulumi/gcp docs for gcp.container.NodePool shape (2026-04-15).
- * This file is a staging copy; once pnpm tsc --noEmit passes in the platform/infra
- * workspace, move to /Users/ramanshrivastava/code/work/openskillmd/platform/infra/src/
- * and import from index.ts.
  *
- * Lifecycle: `pulumi up --stack staging` creates the pool in ~3 min. Delete the
- * import in index.ts and `pulumi up` again to destroy after measurement — it bills
- * hourly while it exists.
+ * Lifecycle: `pulumi up` creates the pool in ~3 min. Remove the call from your
+ * stack and `pulumi up` again to destroy after measurement — it bills hourly
+ * (~$0.07/hr for e2-standard-2) while it exists.
  */
 
 import * as gcp from "@pulumi/gcp";

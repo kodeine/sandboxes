@@ -5,20 +5,23 @@ dashboards, complete signup, and grab the API key. Email verification codes
 are pulled from AgentMail (per-session inbox).
 
 Usage:
+    uv sync --extra signup-agent
     uv run python -m sandboxes.signup_agent e2b
-    uv run python -m sandboxes.signup_agent daytona --no-card-only
     uv run python -m sandboxes.signup_agent all
 
 Env required:
-    ANTHROPIC_API_KEY  - drives the browser-use agent
-    AGENTMAIL_API_KEY  - per-session inbox for email verification (if needed)
+    ANTHROPIC_API_KEY    drives the browser-use agent
+    SIGNUP_GOOGLE_EMAIL  Google account label inserted into the agent's prompt
+                         (the agent assumes you're already signed in via the
+                         browser session — this is informational context only)
+    AGENTMAIL_API_KEY    per-session inbox for email verification (if needed)
 
 Design notes:
     - The agent is given a VERY specific goal string per provider.
     - The agent returns the captured API key as its final answer; we parse and
       write to .env atomically.
     - If a provider asks for a card, the agent is instructed to abort and
-      return 'CARD_REQUIRED' — we skip that provider per the blog-post plan.
+      return 'CARD_REQUIRED' — we skip that provider.
     - Each provider gets a separate browser context (no session bleed).
 """
 
@@ -31,11 +34,12 @@ import re
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent))
-from common import load_env  # noqa: E402
+from sandboxes.common import load_env
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 ENV_PATH = ROOT / ".env"
+
+GOOGLE_EMAIL = os.environ.get("SIGNUP_GOOGLE_EMAIL", "<your-google-email>")
 
 
 # Per-provider instruction templates. The agent receives these as the `task` arg.
@@ -43,10 +47,10 @@ PROVIDER_TASKS: dict[str, dict] = {
     "e2b": {
         "url": "https://e2b.dev/dashboard",
         "task": (
-            "You are on the E2B dashboard. The user is already signed in as "
-            "raman.shrivastava.7@gmail.com. Navigate to the API Keys page "
+            f"You are on the E2B dashboard. The user is already signed in as "
+            f"{GOOGLE_EMAIL}. Navigate to the API Keys page "
             "(sidebar link 'API Keys'). Click 'Create Key'. In the name field, "
-            "enter 'sandbox-blog-2026'. Click the 'Create Key' button in the "
+            "enter 'sandbox-bench'. Click the 'Create Key' button in the "
             "modal. A new API key will be displayed once — copy the FULL key "
             "starting with 'e2b_' and return it. "
             "If anywhere in this flow you see a payment/credit-card requirement, "
@@ -59,10 +63,10 @@ PROVIDER_TASKS: dict[str, dict] = {
     "daytona": {
         "url": "https://app.daytona.io/",
         "task": (
-            "Sign in to Daytona Cloud using 'Continue with Google' "
-            "(raman.shrivastava.7@gmail.com is already the active Google "
+            f"Sign in to Daytona Cloud using 'Continue with Google' "
+            f"({GOOGLE_EMAIL} is already the active Google "
             "account). Once in the dashboard, navigate to API Keys or "
-            "Settings > API Keys. Create a new key named 'sandbox-blog-2026'. "
+            "Settings > API Keys. Create a new key named 'sandbox-bench'. "
             "Copy the full key value. If any credit card step appears, return "
             "'CARD_REQUIRED'. Return ONLY the key or 'CARD_REQUIRED'."
         ),
@@ -72,8 +76,8 @@ PROVIDER_TASKS: dict[str, dict] = {
     "runloop": {
         "url": "https://platform.runloop.ai/",
         "task": (
-            "Sign in to Runloop using Google (raman.shrivastava.7@gmail.com). "
-            "Navigate to API Keys. Create a new key named 'sandbox-blog-2026'. "
+            f"Sign in to Runloop using Google ({GOOGLE_EMAIL}). "
+            "Navigate to API Keys. Create a new key named 'sandbox-bench'. "
             "Copy the full key value (usually starts with 'rl_'). "
             "If a card is required, return 'CARD_REQUIRED'. "
             "Return ONLY the key or 'CARD_REQUIRED'."
@@ -84,9 +88,9 @@ PROVIDER_TASKS: dict[str, dict] = {
     "morph": {
         "url": "https://cloud.morph.so/",
         "task": (
-            "Sign in to Morph Cloud. Use Google OAuth with "
-            "raman.shrivastava.7@gmail.com if available. Navigate to API Keys. "
-            "Create a new key named 'sandbox-blog-2026'. Copy the full key. "
+            f"Sign in to Morph Cloud. Use Google OAuth with "
+            f"{GOOGLE_EMAIL} if available. Navigate to API Keys. "
+            "Create a new key named 'sandbox-bench'. Copy the full key. "
             "CRITICAL: If at ANY point a credit card is required (even for "
             "free tier), return 'CARD_REQUIRED' immediately. "
             "Return ONLY the key or 'CARD_REQUIRED'."

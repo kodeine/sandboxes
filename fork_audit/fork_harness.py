@@ -24,12 +24,11 @@ import sys
 import uuid
 from pathlib import Path
 
+# Invoke via: `cd python && uv run python ../fork_audit/fork_harness.py`.
+# The `sandboxes` package is installed in python/'s venv so this import resolves.
+from sandboxes.common import load_env
+
 HERE = Path(__file__).parent
-ROOT = HERE.parent
-sys.path.insert(0, str(ROOT / "python" / "sandboxes"))
-
-from common import load_env  # noqa: E402
-
 RESULTS_PATH = HERE / "results_fork.json"
 RESULTS_MD_PATH = HERE / "results_fork.md"
 

@@ -28,8 +28,7 @@ import sys
 import time
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent))
-from common import emit, now_ms, run_once_wrapper  # noqa: E402
+from sandboxes.common import emit, now_ms, run_once_wrapper
 
 
 def _sprite_on_path() -> str | None:

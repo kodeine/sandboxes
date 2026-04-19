@@ -1,11 +1,18 @@
 #!/usr/bin/env bash
-# Run GKE Linux-tier tests against the openskillmd cluster.
-# Assumes:
-#   - gcloud profile = raman.shrivastava.fr@gmail.com
-#   - cluster `openskillmd` live in europe-west1-b (openskillmd project)
-#   - `gcloud container clusters get-credentials openskillmd --location=europe-west1-b --project=openskillmd`
-#     has already been run so kubectl points at it
-# Outputs results_k8s.json in this dir.
+# Run GKE Linux-tier tests (tier 2 bubblewrap, tier 3 runc, tier 4 gVisor).
+#
+# Preconditions:
+#   - kubectl points at a GKE cluster (any project) where you can create
+#     ephemeral pods. Outputs results_k8s.json in this dir.
+#   - For the gVisor tier 4 measurement, the cluster needs a node pool with
+#     `sandbox-config: gvisor` (see ../infra/gvisor-pool.ts).
+#
+# Optional safety belt: set EXPECTED_KUBE_CONTEXT to a substring of your
+# expected `kubectl config current-context`. The script refuses to run if the
+# active context doesn't match — useful when you have multiple clusters
+# configured and don't want to run benchmarks against a production one.
+#
+#   EXPECTED_KUBE_CONTEXT=my-bench-cluster bash run_all.sh
 
 set -u
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -17,17 +24,18 @@ append() {
   RESULTS="$(jq --argjson e "$entry" '.tests += [$e]' <<<"$RESULTS")"
 }
 
-# Sanity: confirm we're on the right cluster.
 CTX="$(kubectl config current-context 2>/dev/null || echo UNKNOWN)"
 echo "kube context: $CTX"
-case "$CTX" in
-  *openskillmd*) ;;
-  *)
-    echo "ERROR: kube context is not openskillmd ($CTX). Run:"
-    echo "  gcloud container clusters get-credentials openskillmd --location=europe-west1-b --project=openskillmd"
-    exit 1
-    ;;
-esac
+if [ -n "${EXPECTED_KUBE_CONTEXT:-}" ]; then
+  case "$CTX" in
+    *"$EXPECTED_KUBE_CONTEXT"*) ;;
+    *)
+      echo "ERROR: kube context '$CTX' does not match EXPECTED_KUBE_CONTEXT='$EXPECTED_KUBE_CONTEXT'."
+      echo "Switch contexts (kubectl config use-context ...) or unset EXPECTED_KUBE_CONTEXT."
+      exit 1
+      ;;
+  esac
+fi
 
 time_apply_ready() {
   local manifest="$1"

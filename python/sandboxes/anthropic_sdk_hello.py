@@ -19,11 +19,8 @@ Run:
 from __future__ import annotations
 
 import asyncio
-import sys
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent))
-from common import emit, now_ms, run_once_wrapper  # noqa: E402
+from sandboxes.common import emit, now_ms, run_once_wrapper
 
 
 async def run_once_async() -> None:

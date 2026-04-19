@@ -3,8 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "description": "TypeScript provider scripts for the sandboxes benchmark + fork audit.",
+  "packageManager": "pnpm@9.12.0",
   "scripts": {
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "vercel:hello": "tsx sandboxes/vercel_hello.ts",
+    "vercel:fork": "tsx sandboxes/vercel_fork.ts",
+    "blaxel:hello": "tsx sandboxes/blaxel_hello.ts",
+    "just-bash:hello": "tsx sandboxes/just_bash_hello.ts"
   },
   "dependencies": {
     "@vercel/sandbox": "^1.10.0",
@@ -13,6 +18,7 @@
   },
   "devDependencies": {
     "typescript": "^5.6.0",
-    "@types/node": "^22.0.0"
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0"
   }
 }

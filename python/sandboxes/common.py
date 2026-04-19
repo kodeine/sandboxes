@@ -13,12 +13,12 @@ from dotenv import load_dotenv
 
 
 def load_env() -> None:
-    """Load .env from research/code-validation/ root.
+    """Load .env from the repo root.
 
-    common.py is at research/code-validation/python/sandboxes/common.py
+    Layout: <repo>/python/sandboxes/common.py
       parents[0] = sandboxes/
       parents[1] = python/
-      parents[2] = code-validation/   <-- .env lives here
+      parents[2] = <repo>/   <-- .env lives here (gitignored)
     """
     root = Path(__file__).resolve().parents[2]
     env_path = root / ".env"

@@ -5,7 +5,8 @@
 #   - .env populated (run `cp .env.example .env` and fill what you have)
 #   - python deps installed: `cd python && uv sync`
 #   - typescript deps installed: `cd typescript && npm install`
-#   - optional: `gcloud container clusters get-credentials openskillmd ...` for k8s tier
+#   - optional: any GKE cluster on `kubectl config current-context` for the k8s tier
+#     (gate on a specific cluster with `EXPECTED_KUBE_CONTEXT=...`)
 #
 # Side effects: writes results.json (cold-start), fork_audit/results_fork.{json,md},
 # k8s/results_k8s.json (if kubectl is pointed at the right cluster), local/results_local.json.
@@ -63,9 +64,9 @@ if $SKIP_FORK; then
 else
   (cd "$HERE/python" && uv run python ../fork_audit/fork_harness.py)
   # Vercel fork audit is TS-side (separate from the Python harness) — run if
-  # Vercel creds are present.
+  # Vercel creds are present. Uses pnpm/tsx; install with `cd typescript && pnpm install`.
   if [ -n "${VERCEL_OIDC_TOKEN:-}" ]; then
-    (cd "$HERE/typescript" && npx tsx sandboxes/vercel_fork.ts > "$HERE/fork_audit/results_fork_vercel.json") && \
+    (cd "$HERE/typescript" && pnpm exec tsx sandboxes/vercel_fork.ts > "$HERE/fork_audit/results_fork_vercel.json") && \
       ok "fork_audit/results_fork_vercel.json"
   else
     skip "vercel fork audit (no VERCEL_OIDC_TOKEN — run 'vercel env pull' in a linked project)"
@@ -80,12 +81,8 @@ if $SKIP_K8S; then
 elif ! command -v kubectl >/dev/null 2>&1; then
   skip "k8s tier skipped (kubectl not found)"
 else
-  ctx=$(kubectl config current-context 2>/dev/null || true)
-  if [[ "$ctx" == *openskillmd* ]]; then
-    bash "$HERE/k8s/run_all.sh"
-  else
-    skip "kubectl context is not openskillmd (run: gcloud container clusters get-credentials openskillmd --location=europe-west1-b --project=openskillmd)"
-  fi
+  bash "$HERE/k8s/run_all.sh" \
+    || fail "k8s tier failed — set EXPECTED_KUBE_CONTEXT to gate on a specific cluster"
 fi
 
 # ---------------------------------------------------------------------------
@@ -117,4 +114,4 @@ for r in fork:
 PY
 
 echo
-ok "all measurements written. see SANDBOXES.md for reproducibility guide."
+ok "all measurements written. results.json and fork_audit/results_fork.{json,md} are the canonical artifacts."

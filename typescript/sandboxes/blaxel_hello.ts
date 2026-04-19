@@ -51,7 +51,7 @@ async function main() {
         first_byte_ms: tFirstByte - tReady,
         total_ms: tFirstByte - t0,
         stdout: (logs || "").trim().slice(0, 80),
-        proc_id: (proc as { pid?: number }).pid ?? null,
+        proc_id: (proc as { pid?: number | string }).pid ?? null,
       }),
     );
   } finally {
