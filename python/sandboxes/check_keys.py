@@ -58,7 +58,14 @@ def check_bead() -> None:
         raise RuntimeError("BEAD_API_KEY not set")
     from e2b import Sandbox  # type: ignore[import-not-found]
 
-    Sandbox.list(api_key=key, domain="bead.run").next_items()
+    if os.environ.get("E2B_SANDBOX_URL") is not None:
+        raise RuntimeError("E2B_SANDBOX_URL must be unset when using bead")
+    Sandbox.list(
+        api_key=key,
+        domain="bead.run",
+        api_url="https://api.bead.run",
+        debug=False,
+    ).next_items()
 
 
 def check_daytona() -> None:
