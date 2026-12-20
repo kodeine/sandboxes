@@ -5,8 +5,6 @@ Docs: https://docs.bead.run/
 
 from __future__ import annotations
 
-import os
-
 from sandboxes.common import emit, load_env, now_ms, require_key, run_once_wrapper
 
 BEAD_DOMAIN = "bead.run"
@@ -16,8 +14,6 @@ BEAD_API_URL = "https://api.bead.run"
 def main() -> None:
     load_env()
     api_key = require_key("BEAD_API_KEY")
-    if os.environ.get("E2B_SANDBOX_URL") is not None:
-        raise RuntimeError("E2B_SANDBOX_URL must be unset when using bead")
     from beadrun import Sandbox  # imported after env load so SDK sees the key
 
     t0 = now_ms()
