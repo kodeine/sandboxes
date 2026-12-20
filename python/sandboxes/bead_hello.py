@@ -1,4 +1,4 @@
-"""bead cold-start + echo hello using the E2B-compatible SDK.
+"""bead cold-start + echo hello using the bead SDK.
 
 Docs: https://docs.bead.run/e2b-compatibility
 """
@@ -18,7 +18,7 @@ def main() -> None:
     api_key = require_key("BEAD_API_KEY")
     if os.environ.get("E2B_SANDBOX_URL") is not None:
         raise RuntimeError("E2B_SANDBOX_URL must be unset when using bead")
-    from e2b import Sandbox  # imported after env load so SDK sees the key
+    from beadrun import Sandbox  # imported after env load so SDK sees the key
 
     t0 = now_ms()
     with Sandbox.create(
