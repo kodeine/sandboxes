@@ -1,6 +1,6 @@
 """bead cold-start + echo hello using the bead SDK.
 
-Docs: https://docs.bead.run/e2b-compatibility
+Docs: https://docs.bead.run/
 """
 
 from __future__ import annotations
